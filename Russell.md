@@ -62,4 +62,88 @@ NextJs uses file-based routing, meaning that the file structure reflects the URL
 |:----:|
 |![Route](/images/route.png)|
 
-Basically meaning that if you were to navigate to `/plants` it would load the `page.js`
+Basically meaning that if you were to navigate to `/plants` it would load the `page.js`.
+
+`page.js`
+
+```javascript
+import Plants from '@/components/plants-container'
+import SearchBar from '@/components/searchbar'
+import Heading from '@/components/heading'
+import Styles from '@/styles/app.scss'
+import Colors from '@/styles/variables.scss'
+
+export default function Home() {
+  return (
+    <section>
+      <Heading />
+      <SearchBar />
+      <Plants />
+    </section>
+  )
+}
+
+```
+
+within the `page.js` I am importing different components to give the page UI elements. In this case I am importing the `<Heading />`, `<SearchBar />` and the `<Plant />` component. All the components are pretty self explanatory so I am not gonna go in depth. I will go a little bit in depth in the `<Plants />` component
+
+```javascript
+import Plant from '../plant-card'
+import Styles from './plants-container.module.scss'
+
+const plants = [
+    {
+        id: 1,
+        name: "Aloe Vera",
+        image: "https://www.youwish.nl/wp-content/uploads/2021/05/whitelilyaloe.jpg",
+    },
+    {
+        id: 2,
+        name: "Snake Plant",
+        image: "https://www.youwish.nl/wp-content/uploads/2021/05/whitelilyaloe.jpg",
+    },
+    {
+        id: 4,
+        name: "Fiddle Leaf Fig",
+        image: "https://www.youwish.nl/wp-content/uploads/2021/05/whitelilyaloe.jpg",
+    },
+    {
+        id: 5,
+        name: "Fiddle Leaf Fig",
+        image: "https://www.youwish.nl/wp-content/uploads/2021/05/whitelilyaloe.jpg",
+    },
+    {
+        id: 6,
+        name: "Fiddle Leaf Fig",
+        image: "https://www.youwish.nl/wp-content/uploads/2021/05/whitelilyaloe.jpg",
+    },
+    {
+        id: 7,
+        name: "Fiddle Leaf Fig",
+        image: "https://www.youwish.nl/wp-content/uploads/2021/05/whitelilyaloe.jpg",
+    },
+]
+
+
+const Plants = () => { 
+  return (
+    <ul className={Styles.container}>
+        {plants.map(plant => (
+            <Plant key={plant.id} name={plant.name} image={plant.image} />
+            // <p key={plant.id}>{plant.name}</p>
+        ))}
+    </ul>
+  )
+}
+
+export default Plants
+```
+
+The `plants` component is basically the container for all the "plants" hence the plural with this component I made a dummy array and used the `map` method to loop over a singular `<Plant />` component. In react there is a thing called props. You might be asking what are props?
+
+In React, "props" (short for properties) are a way to pass data from a parent component to its child components. Props are used to make the child components dynamic and reusable, as they can receive different data values from their parent components.
+
+In the `<Plant />` component I am passing 2 properties that are called `name` and `image` now I can use the data from the dummy array in the child component ( `<Plant />` ).
+
+Next I applied some styling to the `<Plant />` component and that was it if you are curious for the styling you can check the commit.
+
