@@ -1,25 +1,30 @@
 # PlantSwap Identifier :four_leaf_clover:
 
-* [Russell](./russel/Page.md)
-    * [Week 1](./russel/Page.md#week-1)
-    * [Week 2](./russel/Page.md#week-2)
-    * [Week 3](./russel/Page.md#week-3)
-    * [Week 4](./russel/Page.md#week-4)
+Teamleden: Russell, Ymaro, Mitchel, Max
 
-* [Ymaro](./ymaro/Page.md)
-    * [Week 1](./ymaro/Page.md#week-1)
-    * [Week 2](./ymaro/Page.md#week-2)
-    * [Week 3](./ymaro/Page.md#week-3)
-    * [Week 4](./ymaro/Page.md#week-4)
-    
-* [Mitchel](./mitchel/Page.md)
-    * [Week 1](./mitchel/Page.md#week-1)
-    * [Week 2](./mitchel/Page.md#week-2)
-    * [Week 3](./mitchel/Page.md#week-3)
-    * [Week 4](./mitchel/Page.md#week-4)
+* [[Russell]]
+    * [Week 1](./Russell.md#week-1)
+    * [Week 2](./Russell.md#week-2)
+    * [Week 3](./Russell.md#week-3)
+    * [Week 4](./Russell.md#week-4)
 
-* [Max](./max/Page.md)
-    * [Week 1](./max/Page.md#week-1)
-    * [Week 2](./max/Page.md#week-2)
-    * [Week 3](./max/Page.md#week-3)
-    * [Week 4](./max/Page.md#week-4)
+* [[Ymaro]]
+    * [Week 1](./Ymaro.md#week-1)
+    * [Week 2](./Ymaro.md#week-2)
+    * [Week 3](./Ymaro.md#week-3)
+    * [Week 4](./Ymaro.md#week-4)
+
+* [[Mitchel]]
+    * [Week 1](./Mitchel.md#week-1)
+    * [Week 2](./Mitchel.md#week-2)
+    * [Week 3](./Mitchel.md#week-3)
+    * [Week 4](./Mitchel.md#week-4)
+
+* [[Max]]
+    * [Week 1](./Max.md#week-1)
+    * [Week 2](./Max.md#week-2)
+    * [Week 3](./Max.md#week-3)
+    * [Week 4](./Max.md#week-4)
+
+
+
