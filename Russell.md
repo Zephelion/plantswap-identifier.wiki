@@ -33,7 +33,7 @@ Next.js is a React framework for server-side rendering (SSR) and static site gen
 
 | Sass |
 |:----:|
-|![Sass](/images/sass.jpeg)|
+|![Sass](images/sass.jpeg)|
 
 
 Sass is an extension of CSS that introduces features like variables, mixins, and nested selectors. These features make your CSS code more modular, reusable, and maintainable.
@@ -52,7 +52,7 @@ Before building our application we first had to create a design (I didn't partic
 My first task was to create the plants page.
 |Design|
 |:----:|
-|![Pagina](/images/plantpagina.png)|
+|![Pagina](images/plantpagina.png)|
 
 This was the design I was given. First I had to create the necessary route for the plants page.
 
@@ -60,7 +60,7 @@ NextJs uses file-based routing, meaning that the file structure reflects the URL
 
 |Route|
 |:----:|
-|![Route](/images/route.png)|
+|![Route](images/route.png)|
 
 Basically meaning that if you were to navigate to `/plants` it would load the `page.js`.
 
