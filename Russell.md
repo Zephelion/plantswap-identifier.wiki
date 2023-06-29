@@ -493,3 +493,6 @@ After all the coding the swap component is implemented like this.
 whenever a user would click on an available plant the component will render based on the state.
 
 If you are curious about the styling you can check the commit :trollface:
+
+## Week 5
+This week I focussed on implementing the redesign
