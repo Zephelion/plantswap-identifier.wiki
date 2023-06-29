@@ -366,3 +366,130 @@ export default NextButton;
 ```
 
 and whenever a user clicks on the button the next step will be updated to 3 and based on some conditions the next component will be loaded.
+
+I ended up wrapping the component in motion container like this
+
+```javascript
+<MotionContainer>
+    <button className={Styles.next} onClick={() => clickFunction(3)}>{label}</button>
+</MotionContainer>
+```
+
+## Week 4
+### Swapping
+The next thing on the bucket list was to create the actual swap component.
+
+```javascript
+export const Swap = ({
+    formDetails,
+    formTips,
+    image,
+}) 
+```
+
+I first collect all the necessary data in order to make the swap work.
+Before getting on the page I run this line of code.
+
+```javascript
+const [plants, setPlants] = useState([]);
+const [chosenPlant, setChosenPlant] = useState({});
+const [isLoading, setIsLoading] = useState(false);
+
+const fetchPlants = async (search = '', isTaken = 'false') => {
+    const data = await axios.get('/api/plants', {
+        params: {
+            search,
+            is_taken: isTaken,
+        }
+    })
+    return data.data
+}
+
+useEffect(() => {
+    (async () => {
+        setIsLoading(true)
+        const { data } = await fetchPlants()
+        setPlants(data)
+        setIsLoading(false)
+    })()
+}, []);
+
+console.log(chosenPlant)
+```
+
+This code initializes state variables for `plants`, `chosenPlant`, and `isLoading`. It fetches the available plants data when the component mounts using the fetchPlants function and stores the data in the plants state. The loading state is updated during the data fetching process.
+
+```javascript
+	return (
+        <>
+            <div>
+                <div className={styles.heading}>
+                    <div className={styles.title}>
+                        <h1>Doneren/ruilen</h1>{plants.length > 1 ? <span>({plants.length} planten beschikbaar)</span> : <span>({plants.length} plant beschikbaar)</span>}
+                    </div>
+                    <p>Selecteer een plant waarmee u wilt ruilen</p>
+                </div>
+                {isLoading ? <LoadingSpinner /> : <ul className={styles.container}>
+                    {plants.map(plant => (
+                        <Plant key={plant.id} name={plant.name} image={plant.image} id={plant.id} chosenPlant={setChosenPlant} />
+                    ))}
+                    </ul>
+                }
+            </div>
+
+            <SwapComponent chosenPlant={chosenPlant} name={formDetails} image={image}/>
+        </>
+
+	)
+```
+This component renders a section with a heading, a list of plants, and a `SwapComponent`. The list of plants is conditionally rendered based on the loading state (`isLoading`). When a plant is selected, the `setChosenPlant` function is called to update the chosenPlant state.
+
+The SwapComponent is responsible for displaying the selected plant and facilitating the swap process.
+
+`SwapComponent`
+
+```javascript
+import Styles from './styles.module.scss'
+import Button from '@/components/common/button'
+
+const Swap = ({chosenPlant, name, image}) => {
+  return (
+    <section className={Styles.container}>
+        <div className={Styles.inner}>
+            <div className={Styles.plant}>
+                <div className={Styles.image}>
+                    <img src={image.src} alt={name} />
+                </div>
+                <span>{name.latin_name}</span>
+            </div>
+
+            <div className={Styles.icon}>
+                <img src="/icons/swap.svg" alt="swap" />
+            </div>
+
+
+            <div className={Styles.chosen}>
+                <div className={Styles.image}>
+                    <img src={chosenPlant.image} alt="" />
+                </div>
+                <span>{chosenPlant.name}</span>
+            </div>
+        </div>
+        { chosenPlant ? <Button buttonId="swap" label="Swap!" /> : null}
+    </section>
+  )
+}
+
+export default Swap
+```
+
+Above is the swap component where I am taking the `chosenPlant, name, image` 
+After all the coding the swap component is implemented like this.
+
+|Swap component|
+|:---:|
+|![Swap](images/Results%20(1).png)|
+
+whenever a user would click on an available plant the component will render based on the state.
+
+If you are curious about the styling you can check the commit :trollface:
