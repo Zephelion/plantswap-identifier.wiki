@@ -189,5 +189,180 @@ If you are curious for the styling you can check the commits :eyes:.
 Thats all I did for this week created the plants overview page and created a details page
 
 ## Week 2
-week 2 is loading...
 
+### Transitions
+To make the application feel a bit smoother I had to implement page transitions whenever a user switches route.
+
+I ended up using a package called `Framer Motion`.
+
+```javascript
+<motion.div
+    initial={{ opacity: 0 }}
+    animate={{ opacity: 1 }}
+    transition={{ duration: 0.5 }}
+    exit={{ opacity: 0 }}
+>
+    <section className={styles.intro}>
+        <Heading />
+        <div>
+            <h2>Planten</h2>
+            <a href="/plants">Bekijk alle &gt;</a>
+        </div>
+        <ul>
+            {plants.map((plant, index) => (
+                <PlantCard key={index} plant={plant} image={plant.image} name={plant.name} />
+            ))}
+        </ul>
+        <h2>Hoe werkt het?</h2>
+        <List>
+            <ListItem>Lorem ipsum</ListItem>
+            <ListItem>Lorem ipsum</ListItem>
+            <ListItem>Lorem ipsum</ListItem>
+        </List>
+    </section>
+</motion.div>
+```
+
+The `motion.div` component from Framer Motion is used to create an animatable div element. It has `initial`, `animate`, `transition`, and `exit` properties defined.
+
+The `initial` property sets the initial state of the component when it mounts, setting the `opacity` to 0 (completely transparent).
+The `animate` property defines the target state of the component during animation, setting the `opacity` to 1 (fully opaque).
+The transition property specifies the `duration` of the animation as 0.5 seconds.
+The exit property defines the state of the component when it unmounts, setting the `opacity` to 0 (completely transparent).
+
+I then place the section within the `motion.div` in order to make it feel smooth.
+
+## Week 3
+### Results component
+After identify the plant I was tasked to create the result component.
+
+```javascript
+export const FotoResults = ({ results }) => {
+      const [activePlantId, setActivePlantId] = useState(null);
+
+      return (
+        <ul>
+            {results.map((result => {
+                const activePlant = result.gbif.id === activePlantId;
+                console.log(activePlant);
+                console.log(activePlantId);
+                return <Result
+                    key={result.gbif.id}
+                    id={result.gbif.id}
+                    name={result.species.scientificName}
+                    image={result.images[0].url.m}
+                    score={Math.round(result.score * 100)} 
+                    setActive={setActivePlantId}
+                    active={activePlant}
+                />
+            }))}
+        </ul>
+    );
+};
+```
+The component receives a prop called `results` and renders a list of `Result` components based on the data provided in the results array.
+
+
+The component uses the `useState` hook to declare a state variable called `activePlantId` and a function `setActivePlantId` to update that state.
+
+Inside the component's return statement, an unordered list `<ul>` is rendered.
+
+The results array is mapped over using the map function to create a list of `Result` components.
+
+For each result in the results array, a series of operations is performed.
+
+The activePlant variable is assigned a boolean value based on whether result.gbif.id matches the activePlantId state.
+
+Two console.log statements are used to log the value of activePlant and activePlantId for debugging purposes.
+
+A Result component is rendered with the following props:
+
+* key is set to `result.gbif.id` to provide a unique identifier for React.
+* id is set to `result.gbif.id` to pass the ID of the result.
+* name is set to result.species.scientificName to provide the scientific name of the species.
+* image is set to result.images[0].url.m to provide the URL of the first image in the images array.
+* score is set to Math.round(result.score * 100) to calculate and provide a rounded score.
+* setActive is set to the setActivePlantId function to allow the Result component to update the activePlantId state.
+* active is set to the value of activePlant to determine if the current result is active or not.
+* The mapped `Result` components are rendered inside the `<ul>`.
+
+The design I was given for the result component.
+|Result design|
+|:----:|
+|![Result](images/Results.png)|
+
+When a user clicks on a result component the card is supposed to get some kind of active state and the next button needs to appear. So how did I handled it in NextJS?.
+
+```javascript
+<Result
+    key={result.gbif.id}
+    id={result.gbif.id}
+    name={result.species.scientificName}
+    image={result.images[0].url.m}
+    score={Math.round(result.score * 100)} 
+    setActive={setActivePlantId}
+    active={activePlant}
+/>
+```
+
+I first pass all the necessary props to the results component as I stated before.
+
+`Result component`
+
+```javascript
+import Styles from './styles.module.scss'
+
+
+
+const Result = ({id, name, image, score, active, setActive}) => {
+
+  const handleActive = (e) => {
+    e.preventDefault();
+    setActive(id)
+  } 
+
+  const styles = Styles.result + (active ? Styles.active : "");
+  return (
+    <li className={styles} onClick={(e) => handleActive(e)}>
+      <p>{name}</p>
+      <div className={Styles.information} >
+          <img src={image} alt="placeholder image" width={140} height={100} />
+          <div>
+              <p>{score}% match.</p>
+          </div>
+      </div>
+    </li>
+  )
+}
+
+export default Result
+```
+The component defines a function named `handleActive`, which is called when the li element is clicked. It prevents the default click behavior and calls the `setActive` function with the `id` prop as the argument. This function is responsible for updating the active plant ID.
+
+The `styles` variable is defined using the `Styles.result` class name. It is concatenated with the `Styles.active` class name if the active prop is true. This allows for conditional styling based on the active state of the component.
+
+Voila thats how to result components gets an active class.
+
+In order to make the next button appear I am checking if there is an activePlantId
+
+```javascript
+const [activePlantId, setActivePlantId] = useState(null);
+
+{activePlantId ? <NextButton clickFunction={updateStep} /> : null}
+```
+
+I then pass a prop called `clickFunction` that handles the multi form.
+
+```javascript
+import Styles from "./styles.module.scss";
+
+const NextButton = ({label = "Doorgaan", clickFunction}) => {
+  return (
+    <button className={Styles.next} onClick={() => clickFunction(3)}>{label}</button>
+  )
+}
+
+export default NextButton;
+```
+
+and whenever a user clicks on the button the next step will be updated to 3 and based on some conditions the next component will be loaded.
