@@ -1,5 +1,5 @@
-# Week 1
-## Introduction
+## Week 1
+### Introduction
 Our team was given the task to create a webapplication for the Buurtcampus Oost that allow users to identify plants based on a picture. PlantSwap is an innovative web application designed to foster social inclusion while promoting the love for plants and gardening. 
 
 This platform brings together individuals from diverse backgrounds, connecting them through their shared interest in plants and creating an inclusive community centered around plants.
@@ -146,4 +146,48 @@ In React, "props" (short for properties) are a way to pass data from a parent co
 In the `<Plant />` component I am passing 2 properties that are called `name` and `image` now I can use the data from the dummy array in the child component ( `<Plant />` ).
 
 Next I applied some styling to the `<Plant />` component and that was it if you are curious for the styling you can check the commit.
+
+### Details
+Next I worked on the details page.
+This was the design I had to make
+|Details|
+|:----:|
+|![Route](images/Detail.png)|
+
+For this I made a new route within the plants directory called plant and created a `page.js`.
+
+```javascript
+import Styles from './page.module.scss'
+import Information from '@/components/information'
+import BackButton from '@/components/back-button'
+import { Suspense } from 'react'
+import Loading from './loading'
+
+
+const page = () => {
+  return (
+    <h1>Individuele plant</h1>
+    <>
+      <Suspense fallback={<Loading/>}>
+        <figure className={Styles.cover}>
+          <img src="/images/cover.svg" alt="Aloe Vera" />
+        </figure>
+        <section className={Styles.information}>
+          <Information />
+        </section>
+      </Suspense>
+      <BackButton />
+    </>
+  )
+}
+```
+
+`<Information />` is imported from the `@/components/information` file. It represents a component responsible for displaying information.
+If you are curious for the styling you can check the commits :eyes:.
+
+### Summary
+Thats all I did for this week created the plants overview page and created a details page
+
+## Week 2
+week 2 is loading...
 
