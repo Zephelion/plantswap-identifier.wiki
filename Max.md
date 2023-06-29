@@ -6,15 +6,15 @@ Met de informatie die we hadden verzameld, gingen we aan de slag met het schrijv
 
 Met een duidelijk beeld van de doelgroep gingen we verder met het ontwerpen van de gebruikersinterface. Ik begon met het maken van schetsen om een idee te krijgen van hoe de flow van de webapplicatie eruit zou kunnen zien. Mijn visie was om op de homepagina een overzicht te tonen van alle beschikbare planten, waarbij elke plant werd vergezeld van een plus-knop rechtsboven om een nieuwe plant toe te voegen. Deze knop zou gebruikers doorverwijzen naar een formulier waar ze een foto van de plant konden uploaden en aanvullende informatie konden invullen. Om gebruikers in staat te stellen hun interesse in specifieke planten aan te geven, plande ik knoppen met de tekst "meenemen" op de gedetailleerde pagina's van elke plant. Deze knoppen zouden gebruikers in staat stellen aan te geven of ze geïnteresseerd waren in het ruilen of doneren van die specifieke plant. Op dat moment had ik nog niet volledig nagedacht over hoe we de PlantNet Identifier API zouden integreren, maar dat was iets waar we later aan konden werken.
 
-<img src="/images/schetsmax.jpg"/>
+![](images/schetsmax.jpg)
 
 Na het schetsen van de gebruikersinterface begon ik mijn concept verder uit te werken in wireframes. Met behulp van de ontwerptool Figma kon ik de lay-out en interactie van de webapplicatie verduidelijken. Dit stelde me in staat om mijn ideeën beter te communiceren met mijn teamleden en onze begeleider Mariska. Het was een waardevol hulpmiddel om feedback te verzamelen en eventuele aanpassingen aan te brengen voordat we ons volledig op de ontwikkeling van de webapplicatie zouden storten.
 
-<img src="/images/wireframes.png"/>
+![](images/wireframes.png)
 
 Daarnaast besloot ik om een extra functionaliteit toe te voegen aan de wireframes: een backend-scherm specifiek voor de admins. Ik was ervan overtuigd dat het belangrijk was dat beheerders van PlantSwap een overzicht hadden van alle transacties die plaatsvonden op het platform. Mijn wireframe voor het backend-scherm gaf admins de mogelijkheid om in de gaten te houden welke planten werden meegenomen en toegevoegd. Bovendien zouden ze in staat zijn om eventuele wijzigingen of aanpassingen aan te brengen indien nodig, waardoor ze de controle en het beheer van het platform konden behouden.
 
-<img src="/images/adminwireframe.png"/>
+![](images/adminwireframe.png)
 
 Aan het einde van de week was het tijd om een belangrijke beslissing te nemen over de technologiestack die we zouden gebruiken voor ons project. Na overweging en overleg binnen het team, kozen we voor Next.js als onze voorkeursoplossing. Hoewel ik zelf nog geen voorkennis had van React, vond ik dit een geweldige kans om te leren en mezelf uit te dagen. Gelukkig hadden andere teamgenoten al ervaring met React en was ik ervan overtuigd dat we als team samen konden werken om deze uitdaging succesvol aan te gaan.
 
@@ -24,7 +24,7 @@ Al met al was de eerste week van ons groepsproject voor PlantSwap een zeer produ
 
 Mijn eerste taak was het ontwerpen van de eerste HiFi-schermen op basis van de wireframes die ik vorige week had gemaakt. Om de juiste sfeer en boodschap over te brengen, koos ik voor een huisstijl met veel groene kleuren. Dit hielp bij het creëren van een visuele uitstraling die duurzaamheid en natuur uitstraalde. Met de HiFi-schermen kon ik een gedetailleerder beeld geven van hoe de uiteindelijke gebruikersinterface eruitzag, waardoor het voor ons team en onze begeleider Mariska gemakkelijker werd om ons concept te begrijpen.
 
-<img src="/images/hifischermen.png"/>
+![](images/hifischermen.png)
 
 In de beginfase van de week had ik besloten om aparte pagina's te maken voor het meenemen en doneren van planten, elk met een eigen formulier. Dit was echter een beslissing die we later in de week als team hebben heroverwogen. Na uitgebreide discussies hebben we besloten om deze twee acties samen te voegen op één pagina. Het nieuwe idee was om gebruikers in staat te stellen met één formulier een plant toe te voegen en deze direct te ruilen. Deze wijziging vereiste enige aanpassingen aan de gebruikersinterface en het formulierontwerp, maar uiteindelijk resulteerde het in een meer gestroomlijnd en intuïtief proces voor de gebruikers van PlantSwap.
 
@@ -100,7 +100,7 @@ Al met al was week 2 een drukke maar zeer productieve week voor mij en ons team.
 
 Een belangrijk aspect deze week was het verwerken van de feedback die we hadden ontvangen tijdens de design reviews. Op basis van deze feedback hebben we enkele kleine aanpassingen doorgevoerd om het design te verbeteren. Een van deze aanpassingen was het wijzigen van de achtergrondkleur. De oorspronkelijke lichtgroene achtergrond zorgde voor minder duidelijk leesbare tekst, vooral in combinatie met de donkergroene tekstkleur. Om dit probleem op te lossen, hebben we de achtergrondkleur gewijzigd naar wit, waardoor de tekst nu veel beter leesbaar is.
 
-<img src="/images/hifischermen2.png"/>
+![](images/hifischermen2.png.jpg)
 
 Een groot deel van mijn tijd heb ik besteed aan het werken aan de detailpagina's voor de planten. Om deze pagina's te ontwikkelen, moesten we de juiste data ophalen uit onze Supabase-database, waaronder afbeeldingen, namen, beschrijvingen, enzovoort. Mijn focus lag voornamelijk op het stylen van deze pagina's. Ik heb ervoor gekozen om ze als een volledig scherm weer te geven, met een uitschuifbaar element waar alle informatie over specifieke planten te lezen is. Daarnaast hebben we een knop "Plant ruilen" toegevoegd onderaan de pagina. Wanneer een gebruiker op deze knop klikt, wordt er een parameter met het plant-ID aan de URL toegevoegd. Dit stelt ons in staat om later in het ruilproces automatisch de geselecteerde plant te identificeren.
 
@@ -141,19 +141,19 @@ export default function Button({ buttonId, label, clickAction, disabled = false}
 
 Om ervoor te zorgen dat de applicatie zowel op mobiele apparaten als op desktops goed functioneert, heb ik een eerste desktopversie van het ontwerp gemaakt in Figma. Hoewel de nadruk voornamelijk ligt op het optimaliseren van de mobiele ervaring, is het belangrijk dat de applicatie ook goed werkt op desktops. Het ontwerp van de desktopversie stelt ons in staat om volgende week aan de slag te gaan met het maken van de applicatie responsive, waarbij we de juiste aanpassingen kunnen doen om ervoor te zorgen dat de applicatie goed werkt op verschillende schermformaten.
 
-<img src="/images/desktopscherm.png"/>
+![](images/desktopscherm.png.jpg)
 
 ## Week 4
 
 Na de design reviews en de feedback van Mariska hebben we besloten om nog een laatste upgrade door te voeren in het design van de applicatie. We hebben een nieuw kleurenpalet geïmplementeerd dat een zeer frisse uitstraling geeft. In de eerdere versies van de applicatie was er een overvloed aan groentinten, wat op zich mooi was, maar soms zorgde voor gebrek aan onderscheid tussen bepaalde elementen. Bijvoorbeeld, de navigatiebalk en knoppen hadden dezelfde kleur, wat leidde tot verwarring. Door het toevoegen van het nieuwe kleurenpalet hebben we ervoor gezorgd dat de elementen duidelijker worden onderscheiden en het gebruiksgemak wordt vergroot.
 
-<img src="/images/hifischermen3.png"/>
+![](images/hifischermen3.png)
 
 Een van mijn belangrijkste taken deze week was het herontwerpen van de homepagina en het toevoegen van meer content. Ik heb een hero-sectie gemaakt met een call-to-action om gebruikers aan te moedigen te beginnen met ruilen. Daarnaast heb ik ook een sectie toegevoegd waarin ik informatie heb verstrekt over PlantSwap, inclusief een Google Maps-locatie waar de stekjeskast zich bevindt. Deze aanvullingen zorgen ervoor dat de homepagina aantrekkelijker en informatiever is voor de gebruikers.
 
 Tijdens het werken aan de swapformulier flow ontvingen we waardevolle feedback van Sanne. Hij merkte op dat het tonen van de geüploade foto eerst zeer klein aan de onderkant van de pagina met de naam en grootte van de afbeelding enige onduidelijkheid veroorzaakte. Naar aanleiding van deze feedback hebben we onmiddellijk wijzigingen aangebracht. Nu wordt de afbeelding groter weergegeven met een knop om door te gaan of opnieuw te beginnen. Dit zorgt voor een verbeterde gebruikerservaring en een duidelijker overzicht van de geüploade foto's.
 
-<img src="/images/fotogeupload.png"/>
+![](images//fotogeupload.png)
 
 Verder heb ik een error state component ontwikkeld. Deze component bestaat uit een eenvoudige pagina met een illustratie, tekst en een knop om terug te keren. We kunnen deze error state tonen wanneer de PlantNet Identifier API geen match heeft gevonden met de geüploade afbeelding. Dit stelt gebruikers in staat om gemakkelijk terug te keren naar de vorige stap en een andere foto te proberen. Het toevoegen van deze error state-component draagt bij aan het verbeteren van de gebruikerservaring en het bieden van duidelijke feedback in geval van fouten.
 
