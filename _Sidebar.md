@@ -3,28 +3,28 @@
 Teamleden: Russell, Ymaro, Mitchel, Max
 
 * [[Russell]]
-    * [Week 1](./Russell.md#week-1)
-    * [Week 2](./Russell.md#week-2)
-    * [Week 3](./Russell.md#week-3)
-    * [Week 4](./Russell.md#week-4)
+    * [Week 1](Russell#week-1)
+    * [Week 2](Russell#week-2)
+    * [Week 3](Russell#week-3)
+    * [Week 4](Russell#week-4)
 
 * [[Ymaro]]
-    * [Week 1](./Ymaro.md#week-1)
-    * [Week 2](./Ymaro.md#week-2)
-    * [Week 3](./Ymaro.md#week-3)
-    * [Week 4](./Ymaro.md#week-4)
+    * [Week 1](Ymaro#week-1)
+    * [Week 2](Ymaro#week-2)
+    * [Week 3](Ymaro#week-3)
+    * [Week 4](Ymaro#week-4)
 
 * [[Mitchel]]
-    * [Week 1](./Mitchel.md#week-1)
-    * [Week 2](./Mitchel.md#week-2)
-    * [Week 3](./Mitchel.md#week-3)
-    * [Week 4](./Mitchel.md#week-4)
+    * [Week 1](Mitchel#week-1)
+    * [Week 2](Mitchel#week-2)
+    * [Week 3](Mitchel#week-3)
+    * [Week 4](Mitchel#week-4)
 
 * [[Max]]
-    * [Week 1](./Max.md#week-1)
-    * [Week 2](./Max.md#week-2)
-    * [Week 3](./Max.md#week-3)
-    * [Week 4](./Max.md#week-4)
+    * [Week 1](Max#week-1)
+    * [Week 2](Max#week-2)
+    * [Week 3](Max#week-3)
+    * [Week 4](Max#week-4)
 
 
 
