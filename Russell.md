@@ -18,7 +18,7 @@ Starting this project me and my team had to choose which programming language we
 
 | NextJS |
 |:----:|
-|![Nextjs](/images/nextjs.webp)|
+|![Nextjs](images/nextjs.webp)|
 
 
 Next.js is a React framework for server-side rendering (SSR) and static site generation (SSG) that provides an excellent developer experience.
