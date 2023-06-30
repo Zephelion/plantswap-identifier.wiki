@@ -172,6 +172,24 @@ export default function ErrorState({ retry }) {
 }
 ```
 
+## Week 5
+
+In de laatste week van ons groepsproject voor PlantSwap heb ik me gericht op de laatste afwerkingen en documentatie.
+
+Aan het begin van de week heb ik de redesign toegepast op de detailpagina's van de planten. Ik heb de CSS aangepast en enkele extra informatievelden toegevoegd, zoals moeilijkheidsgraad, temperatuur en vereiste hoeveelheid zonlicht voor elke plant. Deze informatie was al verwerkt in het formulier en werd opgeslagen in Hygraph. Hierdoor kon ik eenvoudig de extra informatie ophalen en toevoegen aan de HTML van de detailpagina's. Door deze aanpassingen hebben we ervoor gezorgd dat gebruikers meer gedetailleerde informatie krijgen over elke plant, wat bijdraagt aan een betere gebruikerservaring.
+
+![](images/redesigndetail.png)
+
+Vervolgens heb ik me de rest van de week gericht op het maken van de design rationale. In de design rationale leggen we de opdracht, ontwerpkeuzes en de huisstijl van PlantSwap uit. Het was belangrijk dat de design rationale qua vormgeving goed aansloot bij de huisstijl van PlantSwap, dus ik heb ervoor gezorgd dat de vormgeving en stijl consistent waren met de rest van de applicatie. De design rationale is een belangrijk document dat ons denkproces en de beslissingen achter het ontwerp van de applicatie documenteert.
+
+Ten slotte heb ik mijn procesverslag volledig klaargemaakt om in te leveren. Ik moest nog enkele foto's toevoegen en hier en daar wat tekst uitbreiden om een volledig en informatief verslag te hebben.
+
 ## Reflectie
 
-Ik vond dit project erg leuk en uitdagend om aan te werken. Het heeft me de mogelijkheid geboden om eindelijk een beetje bekend te raken met React/Next.js, iets wat ik altijd al wilde leren maar steeds uitstelde. Hoewel ik het gevoel heb dat ik op het gebied van development iets minder heb kunnen bijdragen dan mijn teamgenoten, komt dit voornamelijk door het niveauverschil en de ervaring die zij al hadden met React. Desondanks denk ik dat ik op de juiste manier heb kunnen bijdragen door me te richten op de kleinere en eenvoudigere taken binnen Next.js. Bovendien heb ik dit gecompenseerd door meer verantwoordelijkheid te nemen voor taken die te maken hebben met ontwerpen en vormgeving. Tijdens dit project heb ik verschillende technieken toegepast die ik heb geleerd in de vakken van deze minor, zoals Web App from Scratch (API, import/export, routing), CSS to the Rescue (verschillende CSS-technieken) en Human-Centered Design (probleembeschrijving, gebruikersscenario's).
+Ik vond dit project erg leuk en uitdagend om aan te werken. Het heeft me de mogelijkheid geboden om eindelijk een beetje bekend te raken met React/Next.js, iets wat ik altijd al wilde leren maar steeds uitstelde. Hoewel ik het gevoel heb dat ik op het gebied van development iets minder heb kunnen bijdragen dan mijn teamgenoten, komt dit voornamelijk door het niveauverschil en de ervaring die zij al hadden met React. Desondanks denk ik dat ik op de juiste manier heb kunnen bijdragen aan de kleinere, eenvoudigere taken binnen Next.js. Bovendien heb ik geprobeerd dit te compenseren door meer verantwoordelijkheid te nemen op het gebied van ontwerp en vormgeving.
+
+Tijdens dit project kon ik verschillende vaardigheden toepassen die ik heb geleerd in vakken zoals "Web App from Scratch". Daar maakte ik voor het eerst kennis met het gebruik van import en export in JavaScript, wat goed van pas kwam in Next.js vanwege de vele afzonderlijke componenten. Ook kon ik de vaardigheid om states te maken, zoals de error state, toepassen in dit project.
+
+Daarnaast heb ik tijdens het vak "Browser Technologies" geleerd hoe belangrijk het is om te focussen op de kernfunctionaliteit. In ons project hebben we vanaf het begin duidelijk bepaald wat onze kernfunctionaliteit is, en we hebben ons erop gericht om die eerst volledig te implementeren. Pas daarna zijn we gaan kijken naar eventuele extra functies die we konden toevoegen.
+
+Wat betreft het vak "Human Centered Design", heb ik vooral de methode van het bepalen van de behoeften van de gebruiker toegepast. Dit hebben we gedaan in ons project board op GitHub. Aan het begin van het project hebben we zoveel mogelijk gebruikersbehoeften toegevoegd, waarna we ze een voor een hebben uitgewerkt.

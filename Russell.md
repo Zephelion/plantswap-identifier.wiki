@@ -542,6 +542,20 @@ The third and fourth weeks were dedicated to integrating a database into PlantSw
 
 Reflecting on the completion of this trajectory, I am extremely proud of the accomplishments I have achieved. Building PlantSwap with Next.js has not only provided me with practical web development skills but has also allowed me to explore the potential of creating a community-driven platform centered around plant enthusiasts for the Buurtcampus Oost.
 
+### Wafs
+Because we used NextJS our application wasnt really build from "scratch" but we did build it from upon it using NextJS different frame works and using my general Javascript knowledge.
+
+### CssToTheRescue
+I didnt experiment with the possibilities of css
+
+### PWA
+I didnt implement PWA part of the application but another teammember did
+
+### Real time
+Due to time constraint we didnt implement the real time part
+
+### Browser technologies
+While this wasnt my main focus I did make sure to use semantic HTML in order to make some of the element tabbable but another teammate went more in depth.
 
 
 
