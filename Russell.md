@@ -494,5 +494,58 @@ whenever a user would click on an available plant the component will render base
 
 If you are curious about the styling you can check the commit :trollface:
 
+### Redesign
+The redesign project aimed to improve the user experience and visual appeal of our existing application. We followed a systematic approach, starting with an in-depth analysis of user feedback, usability studies, and market trends. This research phase allowed us to identify pain points, gather insights, and understand user expectations.
+
+I was tasked to implement the redesign of the home page and rework the footer.
+
+|Home page|
+|:----:|
+|![Home](images/Home.png)|
+
+This is how it ended up looking if you are curious about the code you can check the commit :eyes: 
+
+
+
 ## Week 5
-This week I focussed on implementing the redesign
+The final week were I focussed on making the application responsive on some parts. I used media queries in order to achieve that.
+
+Media queries are a feature of CSS (Cascading Style Sheets) that allow web developers to apply different styles or rules to a webpage based on specific characteristics of the device or viewport where the webpage is being displayed. Media queries enable responsive web design, which ensures that web content is displayed optimally across various devices and screen sizes.
+
+How did I apply it?
+
+```css
+@media (min-width: 730px) {
+  main {
+    padding: 4rem;
+    padding: 8rem;
+    padding-bottom: 10rem;
+  }
+}
+```
+
+I am basically telling the code to be executed at a width of 730px or bigger.
+This is how it ended up looking.
+
+|Home page Deskstop| Form |
+|:----:|:----:|
+|![Deskstop](images/Home%20laptop.png)|![Deskstop](images/Form.png)|
+
+## Reflection
+Over the course of the past five weeks, I embarked on an exciting trajectory to develop an application called "PlantSwap" using Next.js. This trajectory has been a transformative journey, filled with valuable experiences and learning opportunities.
+
+During the first week, I laid the foundation for PlantSwap by gaining a solid understanding of Next.js. I familiarized myself with the framework's core concepts, including server-side rendering and routing. This knowledge formed the building blocks that allowed me to create dynamic and responsive web pages.
+
+In the subsequent weeks, I delved deeper into Next.js's advanced features to develop the functionalities required for PlantSwap. I implemented created various user components and learned how to keep code clean and "scoped"
+
+The third and fourth weeks were dedicated to integrating a database into PlantSwap although I wasnt heavily involved in the backend I was still responsible for some of the UI components belonging to it.
+
+Reflecting on the completion of this trajectory, I am extremely proud of the accomplishments I have achieved. Building PlantSwap with Next.js has not only provided me with practical web development skills but has also allowed me to explore the potential of creating a community-driven platform centered around plant enthusiasts for the Buurtcampus Oost.
+
+
+
+
+
+
+
+
