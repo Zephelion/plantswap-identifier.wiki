@@ -178,7 +178,7 @@ In de laatste week van ons groepsproject voor PlantSwap heb ik me gericht op de 
 
 Aan het begin van de week heb ik de redesign toegepast op de detailpagina's van de planten. Ik heb de CSS aangepast en enkele extra informatievelden toegevoegd, zoals moeilijkheidsgraad, temperatuur en vereiste hoeveelheid zonlicht voor elke plant. Deze informatie was al verwerkt in het formulier en werd opgeslagen in Hygraph. Hierdoor kon ik eenvoudig de extra informatie ophalen en toevoegen aan de HTML van de detailpagina's. Door deze aanpassingen hebben we ervoor gezorgd dat gebruikers meer gedetailleerde informatie krijgen over elke plant, wat bijdraagt aan een betere gebruikerservaring.
 
-![](images/redesigndetail.png.png)
+![](images/redesigndetail.png)
 
 Vervolgens heb ik me de rest van de week gericht op het maken van de design rationale. In de design rationale leggen we de opdracht, ontwerpkeuzes en de huisstijl van PlantSwap uit. Het was belangrijk dat de design rationale qua vormgeving goed aansloot bij de huisstijl van PlantSwap, dus ik heb ervoor gezorgd dat de vormgeving en stijl consistent waren met de rest van de applicatie. De design rationale is een belangrijk document dat ons denkproces en de beslissingen achter het ontwerp van de applicatie documenteert.
 
