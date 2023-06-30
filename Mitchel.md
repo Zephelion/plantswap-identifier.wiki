@@ -104,6 +104,8 @@ export default function Input({ type, id, placeholder, value, updateForm, requir
 
 Daarnaast heeft Ymaro de progressbar backend van de form opgezet en heb ik de styling toegevoegd. Hierbij moest ik denken aan hoe ik de bar per stap kon laten groeien en hoe ik de stappen kon laten zien. Dit heb ik gedaan door een `::before` pseudo element te gebruiken. Daarnaast heb ik voor de groeide bar `::after` gebruikt. Met een `active` class kon je zien welke stap je op dat moment was.
 
+Het was een uitdaging om de progressbar te stylen. Ik heb veel moeten zoeken naar de juiste manier om dit te doen. Het was namelijk de bedoeling om uit te zoeken welke stap op dat huidige moment de `active` class had. Dit was opzich niet heel moeilijk, maar het positioneren van de bar bij elke stap. Uiteindelijk heb ik het volgende resultaat gekregen:
+
 ```css
 nav.progress {
     ul {
@@ -185,7 +187,7 @@ nav.progress {
 
 ### Responsive
 
-We waren voornamelijk bezig met mobile first, omdat het in de eerste instantie een mobile application maken. Toch vond ik het wel handig als we tenminste een responsive design hadden. Dan zag het er ook netjes uit zag op een desktop. Daarom heb ik een media query toegevoegd die de layout aanpast op een desktop. 
+We waren voornamelijk bezig met mobile first, omdat het in de eerste instantie een mobile application maken. Toch vond ik het wel handig als we tenminste een responsive design hadden. Dan zag het er ook netjes uit zag op een desktop. Daarom heb ik een media query toegevoegd die de layout aanpast op een desktop. Hier kwam ook het probleem dat de bar nu verschillende dimentiies had bij de verschillende schermgroottes. 
 
 ```css
 @media (min-width:730px){
@@ -234,7 +236,7 @@ In week 3 hebben we volgens mij het meeste voortgang geboekt. We hebben de core 
 
 ### Redesign 
 
-Deze zijn we begonnen met het laatste resign. We hebben veel feedback gekregen van de design review. We hebben deze feedback gebruikt om de applicatie te verbeteren. We hebben de kleuren aangepast en de layout aangepast. We hebben ook een nieuw logo gemaakt.
+Deze zijn we begonnen met het laatste resign. We hebben veel feedback gekregen van de design review. We hebben deze feedback gebruikt om de applicatie te verbeteren. We hebben de kleuren aangepast en de layout aangepast. We hebben ook een nieuw logo gemaakt. 
 
 ![redesign 3](images/hifischermen3.png)
 
