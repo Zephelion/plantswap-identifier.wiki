@@ -7,6 +7,7 @@ Teamleden: Russell, Ymaro, Mitchel, Max
     * [Week 2](Russell#week-2)
     * [Week 3](Russell#week-3)
     * [Week 4](Russell#week-4)
+    * [Week 5](Russell#week-5)
 
 * [[Ymaro]]
     * [Week 1](Ymaro#week-1)
