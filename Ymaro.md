@@ -443,7 +443,7 @@ I am probably going to use the Hygraph API instead of Supabase. This is because 
 
 The feedback talked about the form and its simplicity. I also think we can make it more interesting by adding some animations and maybe a more fun way to fill in the form, but i dont really know if we have enough time for that.
 
-## Week 4: todo: final design, hygraph graphQL
+## Week 4
 
 ### Design
 This week we really focused on the overal color use and the visual design of the application and took one last look at our application.
@@ -553,7 +553,7 @@ So the most important points to look at for the final week are:
 - Look at the performance of the application and run it in lighthouse
 
 
-## Week 5: todo: performance, browser,tech 
+## Week 5
 
 In the final week of the project, the focus was on adding essential features to enhance the application's usability, conducting accessibility testing, fixing the navigation bug and performing code cleanup.
 
